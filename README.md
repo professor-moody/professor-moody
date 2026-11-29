@@ -29,9 +29,10 @@ My work centers on finding memory-safety, type-confusion, integer-overflow, and 
 
 ## Accepted Upstream Contributions & Published Advisories
 
-### Merged Upstream Patches (57 Authored Merged PRs + 14 Maintainer-Merged Fixes Across 26 Repositories)
+### Merged Upstream Patches (58 Authored Merged PRs + 16 Maintainer-Merged Fixes Across 28 Repositories)
 - **ML Runtimes, Compilers, Serialization & Tokenizers:**
   - [`tensorflow/tensorflow`](https://github.com/tensorflow/tensorflow/pulls?q=is%3Apr+author%3Aprofessor-moody+is%3Amerged) (19 merged PRs across `core/framework`, `core/kernels`, `core/grappler`, `core/saved_model`, `core/util/tensor_bundle`, and `core/lib/jpeg`/`webp`: `#130078`, `#129866`, `#129806`, `#129804`, `#129690`, `#129689`, `#129688`, `#129671`, `#129663`, `#129658`, `#129657`, `#129654`, `#129627`, `#129626`, `#129620`, `#129613`, `#129516`, `#129508`, `#129495`)
+  - [`google-ai-edge/LiteRT`](https://github.com/google-ai-edge/LiteRT) (2 maintainer-merged Copybara fixes: [`#8609`](https://github.com/google-ai-edge/LiteRT/issues/8609) / [`b45ae32d4db2`](https://github.com/google-ai-edge/LiteRT/commit/b45ae32d4db27c81659b2913fe70c32d5780736b) and [`#11093`](https://github.com/google-ai-edge/LiteRT/issues/11093) / [`d3e09a202588`](https://github.com/google-ai-edge/LiteRT/commit/d3e09a202588f55addc38e5630367cc9128bbba8))
   - [`protocolbuffers/protobuf`](https://github.com/protocolbuffers/protobuf/commits/main?author=professor-moody) (9 merged `upb` C runtime PRs via Copybara across arena sizing, MiniTable layout counters, extension arrays, and ProtoJSON codecs: `#31236`, `#31128`, `#31104`, `#31097`, `#31010`, `#30959`, `#30958`, `#30787`, `#30785`)
   - [`openxla/xla`](https://github.com/openxla/xla/commits/main?author=professor-moody) (5 merged PRs via Copybara across `xla/service` and `xla/tsl/lib/io`: `#52787`, `#52698`, `#52513`, `#52416`, `#51992`)
   - [`microsoft/onnxruntime`](https://github.com/microsoft/onnxruntime/pull/33517) (`#33517`, plus maintainer-merged fix `#28751`)
@@ -59,10 +60,12 @@ My work centers on finding memory-safety, type-confusion, integer-overflow, and 
   - [`python-pillow/Pillow`](https://github.com/python-pillow/Pillow/pull/10500) (`#10500`)
   - [`google/filament`](https://github.com/google/filament/pull/10644) (`#10644`)
   - [`libjxl/libjxl`](https://github.com/libjxl/libjxl/pull/5075) (JPEG XL codec: `#5075`)
+- **Web Servers & Core Network Infrastructure:**
+  - [`apache/httpd`](https://github.com/apache/httpd/pull/1117) (`mod_ssl` OID leak fix merged to trunk: [`#1117`](https://github.com/apache/httpd/pull/1117) / [`be134ae7260c`](https://github.com/apache/httpd/commit/be134ae7260c))
 
-### Public CVEs & CERT/CC Vulnerability Notes (26 Public CVEs + 3 CERT/CC `VU#` Advisories)
+### Public CVEs & CERT/CC Vulnerability Notes (27 Public CVEs + 3 CERT/CC `VU#` Advisories)
 - **[CVE-2026-124959 / CERT/CC VU#681158](https://www.cve.org/CVERecord?id=CVE-2026-124959)** (`nmslib/hnswlib` & `spotify/voyager`) - Heap out-of-bounds write during HNSW index deserialization when header capacity invariants are violated ([write-up](https://m00dy.sh/notes/when-an-hnsw-index-lies-about-its-capacity)).
-- **[CERT/CC VU#162455](https://m00dy.sh/notes/when-a-shared-rpc-server-hands-back-uncleared-heap)** (`ggml-org/llama.cpp`) - Cross-client uninitialized heap memory disclosure via `GET_TENSOR` in `ggml-rpc` (`#20832`).
+- **[CVE-2026-132615 / CERT/CC VU#162455](https://www.cve.org/CVERecord?id=CVE-2026-132615)** (`ggml-org/llama.cpp`) - Cross-client uninitialized heap memory disclosure via `GET_TENSOR` in `ggml-rpc` (`#20832`, [write-up](https://m00dy.sh/notes/when-a-shared-rpc-server-hands-back-uncleared-heap)).
 - **[CVE-2026-133498](https://www.cve.org/CVERecord?id=CVE-2026-133498)** (`mozilla-ai/llamafile`) - Declared zip entry size wraparound and out-of-bounds read in `llamafile_open_zip` ([`#1038`](https://github.com/mozilla-ai/llamafile/issues/1038), [`#1039`](https://github.com/mozilla-ai/llamafile/pull/1039), [`#1044`](https://github.com/mozilla-ai/llamafile/pull/1044)).
 - **[CVE-2026-133621](https://www.cve.org/CVERecord?id=CVE-2026-133621)** (`shader-slang/slangpy`) - Heap out-of-bounds read in vendored `tinyexr::DecodePixelData` on truncated OpenEXR scanlines ([`#1239`](https://github.com/shader-slang/slangpy/pull/1239)).
 - **[CVE-2026-133610](https://www.cve.org/CVERecord?id=CVE-2026-133610)** (`antirez/gguf-tools`) - Unchecked tensor data offset out-of-bounds read in `gguf_get_tensor` ([`#33`](https://github.com/antirez/gguf-tools/pull/33)).
