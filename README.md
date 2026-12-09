@@ -29,10 +29,10 @@ My work centers on finding memory-safety, type-confusion, integer-overflow, and 
 
 ## Accepted Upstream Contributions & Published Advisories
 
-### Merged Upstream Patches (58 Authored Merged PRs + 16 Maintainer-Merged Fixes Across 28 Repositories)
+### Merged Upstream Patches (61 Authored Merged PRs + 18 Maintainer-Merged Fixes Across 29 Repositories)
 - **ML Runtimes, Compilers, Serialization & Tokenizers:**
   - [`tensorflow/tensorflow`](https://github.com/tensorflow/tensorflow/pulls?q=is%3Apr+author%3Aprofessor-moody+is%3Amerged) (19 merged PRs across `core/framework`, `core/kernels`, `core/grappler`, `core/saved_model`, `core/util/tensor_bundle`, and `core/lib/jpeg`/`webp`: `#130078`, `#129866`, `#129806`, `#129804`, `#129690`, `#129689`, `#129688`, `#129671`, `#129663`, `#129658`, `#129657`, `#129654`, `#129627`, `#129626`, `#129620`, `#129613`, `#129516`, `#129508`, `#129495`)
-  - [`google-ai-edge/LiteRT`](https://github.com/google-ai-edge/LiteRT) (2 maintainer-merged Copybara fixes: [`#8609`](https://github.com/google-ai-edge/LiteRT/issues/8609) / [`b45ae32d4db2`](https://github.com/google-ai-edge/LiteRT/commit/b45ae32d4db27c81659b2913fe70c32d5780736b) and [`#11093`](https://github.com/google-ai-edge/LiteRT/issues/11093) / [`d3e09a202588`](https://github.com/google-ai-edge/LiteRT/commit/d3e09a202588f55addc38e5630367cc9128bbba8))
+  - [`google-ai-edge/LiteRT`](https://github.com/google-ai-edge/LiteRT) (3 maintainer-merged Copybara fixes: [`#8609`](https://github.com/google-ai-edge/LiteRT/issues/8609) / [`b45ae32d4db2`](https://github.com/google-ai-edge/LiteRT/commit/b45ae32d4db27c81659b2913fe70c32d5780736b), [`#11093`](https://github.com/google-ai-edge/LiteRT/issues/11093) / [`d3e09a202588`](https://github.com/google-ai-edge/LiteRT/commit/d3e09a202588f55addc38e5630367cc9128bbba8), and [`#11084`](https://github.com/google-ai-edge/LiteRT/issues/11084) / [`9511fe15ba27`](https://github.com/google-ai-edge/LiteRT/commit/9511fe15ba27fe7f5c79b36807915820d34cf46f))
   - [`protocolbuffers/protobuf`](https://github.com/protocolbuffers/protobuf/commits/main?author=professor-moody) (9 merged `upb` C runtime PRs via Copybara across arena sizing, MiniTable layout counters, extension arrays, and ProtoJSON codecs: `#31236`, `#31128`, `#31104`, `#31097`, `#31010`, `#30959`, `#30958`, `#30787`, `#30785`)
   - [`openxla/xla`](https://github.com/openxla/xla/commits/main?author=professor-moody) (5 merged PRs via Copybara across `xla/service` and `xla/tsl/lib/io`: `#52787`, `#52698`, `#52513`, `#52416`, `#51992`)
   - [`microsoft/onnxruntime`](https://github.com/microsoft/onnxruntime/pull/33517) (`#33517`, plus maintainer-merged fix `#28751`)
@@ -44,7 +44,7 @@ My work centers on finding memory-safety, type-confusion, integer-overflow, and 
   - [`sonos/tract`](https://github.com/sonos/tract/pull/2425) (`#2425`, plus maintainer-merged fixes `#2413` for `CVE-2026-75093` and `#2411` for `CVE-2026-133616`)
   - [`turboderp-org/exllamav3`](https://github.com/turboderp-org/exllamav3/pull/310) (`#310`)
   - [`mozilla-ai/llamafile`](https://github.com/mozilla-ai/llamafile/pull/1039) (`#1039`, plus maintainer-merged fix `#1044` for `CVE-2026-133498`)
-  - [`ollama/ollama`](https://github.com/ollama/ollama/pull/17062) (maintainer-merged fix `#17062` for `CVE-2026-86289`)
+  - [`ollama/ollama`](https://github.com/ollama/ollama/pull/17062) (maintainer-merged fixes [`#17062`](https://github.com/ollama/ollama/pull/17062) for `CVE-2026-86289` and [`#19849`](https://github.com/ollama/ollama/pull/19849))
   - [`ModelCloud/GPTQModel`](https://github.com/ModelCloud/GPTQModel/pull/2950) (maintainer-merged fix `#2950` for `CVE-2026-86288`)
   - [`ml-explore/mlx`](https://github.com/ml-explore/mlx/pull/4179) (maintainer-merged GGUF bounds fix `#4179`)
 - **Vector Indexes & Columnar Storage:**
@@ -53,7 +53,7 @@ My work centers on finding memory-safety, type-confusion, integer-overflow, and 
   - [`unum-cloud/USearch`](https://github.com/unum-cloud/USearch/pull/776) (`#776`)
   - [`spotify/voyager`](https://github.com/spotify/voyager/commit/2e68582c8bd6e22cd14fd3a25f11b720b0fa166b) (maintainer-merged fix `2e68582` for `CVE-2026-124959`)
 - **Computer Vision, Image/3D Codecs, Text Shaping & OCR:**
-  - [`opencv/opencv`](https://github.com/opencv/opencv/pulls?q=is%3Apr+author%3Aprofessor-moody+is%3Amerged) (`#30577`, `#30262`, `#30261`) & [`opencv/opencv_extra`](https://github.com/opencv/opencv_extra/pulls?q=is%3Apr+author%3Aprofessor-moody+is%3Amerged) (`#1431`, `#1430`)
+  - [`opencv/opencv`](https://github.com/opencv/opencv/pulls?q=is%3Apr+author%3Aprofessor-moody+is%3Amerged) (`#30390`, `#30577`, `#30262`, `#30261`) & [`opencv/opencv_extra`](https://github.com/opencv/opencv_extra/pulls?q=is%3Apr+author%3Aprofessor-moody+is%3Amerged) (`#1444`, `#1431`, `#1430`)
   - [`harfbuzz/harfbuzz`](https://github.com/harfbuzz/harfbuzz/pulls?q=is%3Apr+author%3Aprofessor-moody+is%3Amerged) (OpenType text shaping: `#6563`, `#6557`, `#6556`, plus maintainer-merged fixes `#6546` and `#6542`)
   - [`tesseract-ocr/tesseract`](https://github.com/tesseract-ocr/tesseract/pulls?q=is%3Apr+author%3Aprofessor-moody+is%3Amerged) (OCR: `#4671`, `#4670`)
   - [`pnggroup/libpng`](https://github.com/pnggroup/libpng/pull/973) (APNG sequential reader: `#973`)
@@ -63,7 +63,8 @@ My work centers on finding memory-safety, type-confusion, integer-overflow, and 
 - **Web Servers & Core Network Infrastructure:**
   - [`apache/httpd`](https://github.com/apache/httpd/pull/1117) (`mod_ssl` OID leak fix merged to trunk: [`#1117`](https://github.com/apache/httpd/pull/1117) / [`be134ae7260c`](https://github.com/apache/httpd/commit/be134ae7260c))
 
-### Public CVEs & CERT/CC Vulnerability Notes (27 Public CVEs + 3 CERT/CC `VU#` Advisories)
+### Public CVEs, Published GHSAs & CERT/CC Vulnerability Notes (27 Public CVEs + 3 CERT/CC `VU#` Advisories)
+- **[GHSA-5m7m-fgmv-4pfx](https://github.com/vllm-project/vllm/security/advisories/GHSA-5m7m-fgmv-4pfx)** (`vllm-project/vllm`) - Malformed P2P `kv_transfer_params` role terminates `EngineCore` (`v0.35.0`).
 - **[CVE-2026-124959 / CERT/CC VU#681158](https://www.cve.org/CVERecord?id=CVE-2026-124959)** (`nmslib/hnswlib` & `spotify/voyager`) - Heap out-of-bounds write during HNSW index deserialization when header capacity invariants are violated ([write-up](https://m00dy.sh/notes/when-an-hnsw-index-lies-about-its-capacity)).
 - **[CVE-2026-132615 / CERT/CC VU#162455](https://www.cve.org/CVERecord?id=CVE-2026-132615)** (`ggml-org/llama.cpp`) - Cross-client uninitialized heap memory disclosure via `GET_TENSOR` in `ggml-rpc` (`#20832`, [write-up](https://m00dy.sh/notes/when-a-shared-rpc-server-hands-back-uncleared-heap)).
 - **[CVE-2026-133498](https://www.cve.org/CVERecord?id=CVE-2026-133498)** (`mozilla-ai/llamafile`) - Declared zip entry size wraparound and out-of-bounds read in `llamafile_open_zip` ([`#1038`](https://github.com/mozilla-ai/llamafile/issues/1038), [`#1039`](https://github.com/mozilla-ai/llamafile/pull/1039), [`#1044`](https://github.com/mozilla-ai/llamafile/pull/1044)).
