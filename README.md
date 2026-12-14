@@ -29,7 +29,7 @@ My work centers on finding memory-safety, type-confusion, integer-overflow, and 
 
 ## Accepted Upstream Contributions & Published Advisories
 
-### Landed Upstream Patches: 61 authored changes landed (45 GitHub merges and 16 mirror landings), excluding 1 rolled-back PR, plus 19 maintainer fixes across 30 repositories
+### Landed Upstream Patches: 61 authored changes landed (45 GitHub merges and 16 mirror landings), excluding 1 rolled-back PR, plus 20 maintainer fixes across 31 repositories
 - **ML Runtimes, Compilers, Serialization & Tokenizers:**
   - [`tensorflow/tensorflow`](https://github.com/tensorflow/tensorflow/pulls?q=is%3Apr+author%3Aprofessor-moody+is%3Amerged) (19 merged PRs across `core/framework`, `core/kernels`, `core/grappler`, `core/saved_model`, `core/util/tensor_bundle`, and `core/lib/jpeg`/`webp`: `#130078`, `#129866`, `#129806`, `#129804`, `#129690`, `#129689`, `#129688`, `#129671`, `#129663`, `#129658`, `#129657`, `#129654`, `#129627`, `#129626`, `#129620`, `#129613`, `#129516`, `#129508`, `#129495`)
   - [`google-ai-edge/LiteRT`](https://github.com/google-ai-edge/LiteRT) (3 maintainer-merged Copybara fixes: [`#8609`](https://github.com/google-ai-edge/LiteRT/issues/8609) / [`b45ae32d4db2`](https://github.com/google-ai-edge/LiteRT/commit/b45ae32d4db27c81659b2913fe70c32d5780736b), [`#11093`](https://github.com/google-ai-edge/LiteRT/issues/11093) / [`d3e09a202588`](https://github.com/google-ai-edge/LiteRT/commit/d3e09a202588f55addc38e5630367cc9128bbba8), and [`#11084`](https://github.com/google-ai-edge/LiteRT/issues/11084) / [`9511fe15ba27`](https://github.com/google-ai-edge/LiteRT/commit/9511fe15ba27fe7f5c79b36807915820d34cf46f))
@@ -62,6 +62,7 @@ My work centers on finding memory-safety, type-confusion, integer-overflow, and 
   - [`alembic/alembic`](https://github.com/alembic/alembic/pull/513) (maintainer-merged rework [`#513`](https://github.com/alembic/alembic/pull/513) of our PR [`#511`](https://github.com/alembic/alembic/pull/511): null `IDataPtr` check in Ogawa `ReadDimensions`)
 - **Web Servers & Core Network Infrastructure:**
   - [`apache/httpd`](https://github.com/apache/httpd/pull/1117) (`mod_ssl` OID leak fix merged to trunk: [`#1117`](https://github.com/apache/httpd/pull/1117) / [`be134ae7260c`](https://github.com/apache/httpd/commit/be134ae7260c))
+  - [`warmcat/libwebsockets`](https://github.com/warmcat/libwebsockets) (maintainer-landed fix `40862089189c` on `main-dev` / queued for `main` & `v5.1-stable` with `Reported-by:`: 224-byte OpenSSL `EVP_PKEY_encrypt` heap buffer overwrite in `lws_jwe_encrypt_rsa_aes_gcm`, caught by re-instrumenting `libcrypto.so.3` under ASan)
 - **Accessibility & System Services:**
   - [`brltty/brltty`](https://github.com/brltty/brltty/commit/175011088fe961b2c44cf2a5a386e7669ae55c87) (maintainer-landed fix [`175011088fe9`](https://github.com/brltty/brltty/commit/175011088fe961b2c44cf2a5a386e7669ae55c87): AtSpi2 screen driver D-Bus reply type checks)
 
